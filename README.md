@@ -30,34 +30,34 @@
 
 ## 💻 科技动态
 
-1. [欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期](https://www.ithome.com/1/034/047.htm)
-2. [上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖](https://www.ithome.com/1/034/045.htm)
-3. [酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布](https://www.ithome.com/1/034/044.htm)
-4. [美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高](https://www.ithome.com/1/034/043.htm)
-5. [iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新](https://www.ithome.com/1/034/042.htm)
-6. [美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地](https://www.ithome.com/1/034/041.htm)
-7. [韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏](https://www.ithome.com/1/034/040.htm)
-8. [黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](https://www.ithome.com/1/034/039.htm)
+1. [爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划](https://www.ithome.com/1/034/076.htm)
+2. [零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务](https://www.ithome.com/1/034/074.htm)
+3. [南极海冰面积四周锐减 50 万平方英里，创历史新低](https://www.ithome.com/1/034/073.htm)
+4. [6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源](https://www.ithome.com/1/034/072.htm)
+5. [科学家研发月壤气凝胶，有望用于月球基地保温隔热](https://www.ithome.com/1/034/071.htm)
+6. [重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出](https://www.ithome.com/1/034/070.htm)
+7. [未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心](https://www.ithome.com/1/034/069.htm)
+8. [Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰](https://www.ithome.com/1/034/067.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 27,344（今日 +1,367） · Python
+1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 27,470（今日 +1,367） · Python
    A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo…
-2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 329,148（今日 +819） · Shell
+2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 329,232（今日 +819） · Shell
    An agentic skills framework software development methodology that works.
-3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 67,559（今日 +561） · Python
+3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 67,627（今日 +561） · Python
    "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 72,574（今日 +395） · Python
+4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 72,613（今日 +395） · Python
    🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 20,203（今日 +215） · TypeScript
+5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 20,221（今日 +215） · TypeScript
    Cursor plugin specification and official plugins
-6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 212,326（今日 +717） · TypeScript
+6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 212,390（今日 +717） · TypeScript
    Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
-7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 33,763（今日 +135） · C
+7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 33,778（今日 +135） · C
    The official NGINX Open Source repository.
-8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 13,042（今日 +113） · C++
+8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 13,053（今日 +113） · C++
    OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 <sub>来源：GitHub Trending</sub>
