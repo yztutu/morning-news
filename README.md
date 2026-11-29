@@ -6,70 +6,71 @@
 
 ---
 
-# 每日科技早报 · 2026-11-28 星期六
+# 每日科技早报 · 2026-11-29 星期日
 
 ## 📰 国内要闻
 
-1. 统计局：前 10 个月全国规模以上工业企业利润增长 16.0%，高技术制造业引领作用凸显
-2. 《大额存单管理办法》公布：个人投资人认购大额存单起点降为不低于 10 万元，明年 3 月 21 日起施行
-3. 央行发布人民币存贷款利率管理新规：取消贷款罚息利率的上下限，明年 3 月 21 日起施行
-4. 北京出台养犬管理条例：五环内实行一户一犬，不得饲养大型犬，明年 4 月 1 日起实施
-5. 广电新规正式施行：电视不得播放开机广告，首页应设立免费专区
-6. 中国老年人口数量前 10 省份：9 省老年人口超 1500 万，山东老年人口超 2581 万全国第一
-7. 多地公布中小学食堂自营改革进展：一份 10 元餐，7 元变成学生碗里的肉蛋菜
-8. 国常会 “稳市” 提振 A 股，27 日全市场 5382 股上涨，426 股涨停，沪指涨超 3% 收复 3600 点，科创板一天涨回全年跌幅
-9. DeepSeek 开始 “打表计费”？实测个人聊天仍免费，灰度功能只是成本可视化
-10. 联合国贸发会议报告：2026 年全球海运贸易量预计零增长
-11. 日产汽车在华销量大减，计划首次将与中国合资生产汽车 “反向进口” 至日本销售
-12. 日本拟于明年秋季选定多个 “副首都”，在大灾难时替代承担部分首都功能，北海道、爱知县、大阪府、福冈县正争取
-13. 越南将担任 2027 年 APEC 东道主，会议将于 2027 年 11 月在越南富国岛举行
-14. 美国感恩节强风暴来袭：暴雨、洪水、航班停飞，东海岸 83 万户家庭断电
-15. 英国净移民人数暴跌：一年时间从 20.4 万降到 7.7 万，创近 30 年来最低纪录
+1. 气象台：湖北、湖南、江西等地下周局部气温或回暖至 30℃，较常年同期偏高 10℃左右
+2. 今年前 10 个月物流业总收入 12.3 万亿元，同比增长 4.2%，稳中有进、持续向优
+3. 数据显示：全国电视开机率已降至 30%，开机广告、套娃会员劝退用户
+4. 多所高校打假 “同等学力申硕”：交费包过、不用上课、免试入学都是虚假宣传
+5. 澳门居民珠海养老服务落地：每人每月补助 5000 元，参与计划的澳门居民须年满 65 岁
+6. 国产全磁悬浮人工心脏已上市：重量仅 90 克，已落地全国超 150 家医院，覆盖 8 岁到 90 岁人群
+7. 青海发现一具保存完好的南方猛犸象头骨化石，系国内首次
+8. 国际金价大幅上涨重返 3650 美元，创三周来首次周线上涨，国内金饰克价涨至 1092 元
+9. 神舟二十三号和神舟二十四号航天员完成在轨交接，3 名航天员将携 “神秘礼物” 返回地球
+10. 巴基斯坦庆祝航天员进入太空，宣布将每年的 11 月 25 日定为本国 “航天纪念日”
+11. 全球最大 “人造太阳” 迎新进展：托卡马克装配提速，剩余模块或于明年二季度就位
+12. 日本拟调整 “老人” 定义：将现行的老年人标准从 65 岁上调至 70 岁或 75 岁
+13. 法国经济自二季度起已进入技术性轻微衰退，标普下调法国主权信用评级展望至负面
+14. 美国联合忠诚银行被关闭，总资产约 59 亿美元，为两年多来美最大银行倒闭案
+15. 近 30 万加拿大民众要求驱逐美国大使，实名联署请愿书已提交国会
 
 <sub>来源：60 秒读懂世界</sub>
 
 ## 💻 科技动态
 
-1. [马斯克：Grok Bot 的目标是让你可以构建整个公司](https://www.ithome.com/1/033/827.htm)
-2. [“iPod 之父”法德尔：OpenAI 曾邀乔纳森 · 艾维打造实体 AI 设备，因为苹果永远不会提供数据](https://www.ithome.com/1/033/824.htm)
-3. [Galaxy S27 系列手机专享，三星 One UI 9.5 Beta 曝光 36 项 AI 新功能](https://www.ithome.com/1/033/822.htm)
-4. [影石 Ace Pro 3 被曝采用 1/1.1 英寸方形传感器、双 OLED 屏、2250mAh 电池，12 月 1 日发布](https://www.ithome.com/1/033/821.htm)
-5. [三星 One UI 9.5 酝酿贴心功能：手机忘记充电，系统会提醒你](https://www.ithome.com/1/033/820.htm)
-6. [迈从 Ace 68 GT 绯刃银版开售：全铝 16K 磁轴，到手价 881.18 元](https://www.ithome.com/1/033/819.htm)
-7. [“GTA 6 终于来了”：微软 GitHub 力挺 PS5 转 PC 工具惹争议，官方火速删除推文](https://www.ithome.com/1/033/818.htm)
-8. [歼-35A 飞抵珠海将首次以真机形式进馆展出，12 月 7 日航展开幕](https://www.ithome.com/1/033/817.htm)
+1. [欧盟将插混汽车排放评定规则调整推迟至 2030 年，车企获政策缓冲期](https://www.ithome.com/1/034/047.htm)
+2. [上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖](https://www.ithome.com/1/034/045.htm)
+3. [酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布](https://www.ithome.com/1/034/044.htm)
+4. [美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高](https://www.ithome.com/1/034/043.htm)
+5. [iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新](https://www.ithome.com/1/034/042.htm)
+6. [美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地](https://www.ithome.com/1/034/041.htm)
+7. [韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏](https://www.ithome.com/1/034/040.htm)
+8. [黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](https://www.ithome.com/1/034/039.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 26,307（今日 +1,608） · Python
+1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 27,344（今日 +1,367） · Python
    A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo…
-2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 328,440（今日 +922） · Shell
+2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 329,148（今日 +819） · Shell
    An agentic skills framework software development methodology that works.
-3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 67,093（今日 +666） · Python
+3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 67,559（今日 +561） · Python
    "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 72,283（今日 +660） · Python
+4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 72,574（今日 +395） · Python
    🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 20,044（今日 +243） · TypeScript
+5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 20,203（今日 +215） · TypeScript
    Cursor plugin specification and official plugins
-6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 211,793（今日 +822） · TypeScript
+6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 212,326（今日 +717） · TypeScript
    Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
-7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 33,688（今日 +146） · C
+7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 33,763（今日 +135） · C
    The official NGINX Open Source repository.
-8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 12,972（今日 +151） · C++
+8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 13,042（今日 +113） · C++
    OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 <sub>来源：GitHub Trending</sub>
 
 ---
 
-☀️ 跳出固有舒适圈子，敢于尝试新可能，突破局限遇见更好的自己
+☀️ 适时回望走过的路，总结得失调整方向，整装再出发步履更坚定。
 
 ---
 
 ## 📚 历史存档
 
+- [2026-11-29](editions/2026-11-29.md)
 - [2026-11-28](editions/2026-11-28.md)
 - [2026-11-27](editions/2026-11-27.md)
 - [2026-11-26](editions/2026-11-26.md)
