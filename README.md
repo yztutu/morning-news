@@ -6,7 +6,7 @@
 
 ---
 
-# 每日科技早报 · 2026-12-03 星期四
+# 每日科技早报 · 2026-12-04 星期五
 
 ## 📰 国内要闻
 
@@ -16,34 +16,34 @@
 
 ## 💻 科技动态
 
-1. [谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音](https://www.ithome.com/1/036/051.htm)
-2. [鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿](https://www.ithome.com/1/036/049.htm)
-3. [男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动](https://www.ithome.com/1/036/048.htm)
-4. [华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松](https://www.ithome.com/1/036/047.htm)
-5. [欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%](https://www.ithome.com/1/036/046.htm)
-6. [《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时](https://www.ithome.com/1/036/045.htm)
-7. [小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机](https://www.ithome.com/1/036/044.htm)
-8. [《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商](https://www.ithome.com/1/036/043.htm)
+1. [EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架](https://www.ithome.com/1/036/673.htm)
+2. [Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团](https://www.ithome.com/1/036/671.htm)
+3. [英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz](https://www.ithome.com/1/036/669.htm)
+4. [绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统](https://www.ithome.com/1/036/668.htm)
+5. [单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录](https://www.ithome.com/1/036/665.htm)
+6. [华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里](https://www.ithome.com/1/036/657.htm)
+7. [欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》](https://www.ithome.com/1/036/648.htm)
+8. [微信安卓版 8.0.81 最新官方内测版下载发布](https://www.ithome.com/1/036/647.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 32,875（今日 +1,593） · Python
+1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 34,364（今日 +1,418） · Python
    A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo…
-2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 331,261（今日 +975） · Shell
+2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 332,212（今日 +906） · Shell
    An agentic skills framework software development methodology that works.
-3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 69,849（今日 +578） · Python
+3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 70,489（今日 +588） · Python
    "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 74,737（今日 +557） · Python
+4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 75,265（今日 +512） · Python
    🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 21,028（今日 +232） · TypeScript
+5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 21,354（今日 +287） · TypeScript
    Cursor plugin specification and official plugins
-6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 215,163（今日 +842） · TypeScript
+6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 216,197（今日 +969） · TypeScript
    Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan…
-7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 34,239（今日 +130） · C
+7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 34,347（今日 +119） · C
    The official NGINX Open Source repository.
-8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 13,579（今日 +157） · C++
+8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 13,735（今日 +128） · C++
    OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 <sub>来源：GitHub Trending</sub>
@@ -56,6 +56,7 @@
 
 ## 📚 历史存档
 
+- [2026-12-04](editions/2026-12-04.md)
 - [2026-12-03](editions/2026-12-03.md)
 - [2026-12-02](editions/2026-12-02.md)
 - [2026-12-01](editions/2026-12-01.md)
