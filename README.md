@@ -16,35 +16,34 @@
 
 ## 💻 科技动态
 
-1. [EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架](https://www.ithome.com/1/036/673.htm)
-2. [Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团](https://www.ithome.com/1/036/671.htm)
-3. [英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz](https://www.ithome.com/1/036/669.htm)
-4. [绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统](https://www.ithome.com/1/036/668.htm)
-5. [单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录](https://www.ithome.com/1/036/665.htm)
-6. [华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里](https://www.ithome.com/1/036/657.htm)
-7. [欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》](https://www.ithome.com/1/036/648.htm)
-8. [微信安卓版 8.0.81 最新官方内测版下载发布](https://www.ithome.com/1/036/647.htm)
+1. [微信：12 月 10 日起将加强“自媒体”账号信息注册、修改的核验管理](https://www.ithome.com/1/037/260.htm)
+2. [谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型](https://www.ithome.com/1/037/259.htm)
+3. [抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论](https://www.ithome.com/1/037/258.htm)
+4. [米哈游推出《绝区零》迷你相机盲盒：1280×720 分辨率，129 元](https://www.ithome.com/1/037/249.htm)
+5. [米哈游推出《崩坏：星穹铁道》砂金 · 戏浪机械 / 磁轴键盘，758 元](https://www.ithome.com/1/037/242.htm)
+6. [“特斯拉辅助驾驶”中国道路实测视频上线官网：首页第一屏展示，FSD 入华在即](https://www.ithome.com/1/037/241.htm)
+7. [广汽集团：2026 年 11 月汽车销量 12.56 万辆，同比下降 30.11%](https://www.ithome.com/1/037/239.htm)
+8. [迄今最详细银河系地图数据公布：28 亿颗天体，距离地球最近黑洞只有 650 光年](https://www.ithome.com/1/037/237.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** — ⭐ 34,364（今日 +1,418） · Python
-   A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-repo…
-2. **[obra/superpowers](https://github.com/obra/superpowers)** — ⭐ 332,212（今日 +906） · Shell
-   An agentic skills framework software development methodology that works.
-3. **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — ⭐ 70,489（今日 +588） · Python
-   "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-4. **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** — ⭐ 75,265（今日 +512） · Python
-   🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-5. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 21,354（今日 +287） · TypeScript
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** — ⭐ 338,921（今日 +743） · Shell
+   Skills for Real Engineers. Straight from my .agents directory.
+2. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 90,864（今日 +47） · C++
+   Bitcoin Core integration/staging tree
+3. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 16,702（今日 +222） · TypeScript
+   The Open Standard for Generative UI
+4. **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — ⭐ 20,176（今日 +291） · Python
+5. **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** — ⭐ 21,191（今日 +58）
+   🎓 Um caminho para a educação autodidata em Ciência da Computação!
+6. **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** — ⭐ 2,874（今日 +134） · Kotlin
+   A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perform…
+7. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 31,082（今日 +102） · TypeScript
+   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+8. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 21,514（今日 +279） · TypeScript
    Cursor plugin specification and official plugins
-6. **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** — ⭐ 216,197（今日 +969） · TypeScript
-   Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexan…
-7. **[nginx/nginx](https://github.com/nginx/nginx)** — ⭐ 34,347（今日 +119） · C
-   The official NGINX Open Source repository.
-8. **[openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)** — ⭐ 13,735（今日 +128） · C++
-   OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
 
 <sub>来源：GitHub Trending</sub>
 
