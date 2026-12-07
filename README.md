@@ -6,70 +6,70 @@
 
 ---
 
-# 每日科技早报 · 2026-12-06 星期日
+# 每日科技早报 · 2026-12-07 星期一
 
 ## 📰 国内要闻
 
-1. 11 月中国仓储指数为 51.4%，较上月回升 1.6 个百分点，时隔三个月重回扩张区间
-2. 11 月中国大宗商品价格指数为 131.9 点，同比上涨 15.5%
-3. 多家银行宣布：下调存款利率，调整覆盖短、中、长期多个期限
-4. 浙江：推行小学每周一天 “无作业日”，初中每周一天 “半小时作业日”，探索落实 “作业熔断” 机制
-5. 《我不是药神》原型明年 1 月停药，从曾经一年吃掉一套房，到现在每月最低只要 100 多块钱
-6. 世界最快高铁列车 CR450 动车组完成设计定型，标志着我国率先构建起时速 400 公里高速列车技术体系
-7. 天问二号探测器对小行星 2016HO3 实施首次采样，成功获取到小行星样品
-8. 张雪机车新工厂正式动工：达产后预计年产摩托车 50 万辆、年产值突破百亿元
-9. “南天门计划：” 新机型 “寒光” 乙型概念战机模型，首次亮相中国航展
-10. 证监会拟立处罚新规：严打内幕交易、“老鼠仓”
-11. 比特币跌破 4.2 万美元，年内累计跌超 52%，近 24 小时超 59 万人爆仓
-12. 瑞银：全球亿万富豪财富创历史新高，一年增长近 25%，亚太地区亿万富豪人数最多
-13. 巴西总统宣布巴西将不再遵守南方共同市场规则，指责阿根廷、乌拉圭私自与外部国家达成协议
-14. 美国发布 73 页肯尼迪遇刺重磅报告：CIA 在案发前已监控了枪手 4 年
-15. 法、英等约 40 国达成共识，将加强对俄 “影子舰队” 船只拦截力度，以提高俄运营成本
+1. 多个热门旅游城市酒店提前挂出 2027 年春节房价，有酒店标价从 459 元涨到 2589 元，涨幅达 5 倍
+2. 年末多家中小银行再掀存款降息潮，部分‌长期限利率‌与国有大行持平甚至‌倒挂‌
+3. 乘联分会崔东树：今年前 11 月新车共 144 款，自主品牌包揽 114 款
+4. 国际乒联混合团体世界杯：中国队 8 比 1 战胜日本，收获四连冠
+5. 多地整治婚介机构乱象：有红娘收 9999 元仅提供两个相亲对象微信号
+6. 微短剧专项治理举措落地，红果清理 “重生”“甜宠”“穿越” 等分类标签，大量同质化套路化劣质剧退场
+7. 湖南郴州 “永兴银楼” 再次流拍，据称由 5 万两白银打造，含纯银 1.75 吨，评估价 1204.7 万元
+8. 我国科研人员发布目前精度最高的 “地球重力图”，局部精度较此前国际最高水平最多提升约 37%
+9. 珠海航展 7 日开幕：近 50 个国家和地区的超 1100 家企业参展，参展装备超过 3000 件
+10. 美股步入 “不眠时代”：7 日上午 10 点起正式进入 “23 小时交易”‌，每日仅休市 1 小时
+11. 研究显示：今夏极端天气致欧洲经济活动损失 1120 亿欧元，系去年的约 2.6 倍
+12. 梅赛德斯 - 奔驰与工会达成初步协议：将保留德国全部工厂，员工同意延长工时
+13. 李在明夫妇正式入住青瓦台官邸，结束 1672 天 “龙山洞时代”
+14. 马航 MH370 航班失踪 12 年后重启搜寻，并与搜寻公司签 7000 万美元对赌协议，只有找到客机残片，才能获得报酬
+15. 美国一架 F-16 战机 4 日在霍尔木兹海峡附近坠毁，美媒称初步迹象显示系被己方误击
 
 <sub>来源：60 秒读懂世界</sub>
 
 ## 💻 科技动态
 
-1. [加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍](https://www.ithome.com/1/037/622.htm)
-2. [全何 DDR5 RDIMM 可超频灯条再进阶：新增 128GB 单条 8000MT/s 内存模组](https://www.ithome.com/1/037/620.htm)
-3. [CHERRY XTRFY PIXIU80 键盘亮相，《少女前线 2：追放》莉丝贝特联名款首发](https://www.ithome.com/1/037/619.htm)
-4. [暖心：贝塞斯达让患癌玩家提前体验《上古卷轴 6：哨兵》](https://www.ithome.com/1/037/618.htm)
-5. [盖世小鸡 X5 Lite 拉伸手柄 XBOX 25 周年纪念版国行上市：绿透外观，249 元](https://www.ithome.com/1/037/617.htm)
-6. [张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起](https://www.ithome.com/1/037/616.htm)
-7. [字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑](https://www.ithome.com/1/037/614.htm)
-8. [凯迪拉克：已对“虚假召回”诈骗行为取证，将追责](https://www.ithome.com/1/037/613.htm)
+1. [小米 18 手机定档 12 月 10 日发布：搭载高通第六代骁龙 8 至尊版处理器，双 2 亿徕卡影像](https://www.ithome.com/1/037/825.htm)
+2. [为境外电诈团伙提供技术服务，公安部网安局公布帮助信息网络犯罪活动罪 5 起典型案例](https://www.ithome.com/1/037/824.htm)
+3. [马斯克：目标大约一周内向全美儿童发放第一批 SpaceX 股票，限售期结束后我个人再送一股](https://www.ithome.com/1/037/823.htm)
+4. [华为自带线全能充移动电源（40W 10000）开售：5 色可选、新国标可上飞机，249 元](https://www.ithome.com/1/037/822.htm)
+5. [机械革命推出 JG87Y/Pro 系列键盘：87 键布局，提供 1KHz / 双 8KHz 回报率版本，129 元起](https://www.ithome.com/1/037/820.htm)
+6. [《GTA 6》发售不到一个月，玩家称从一张明信片里找到了疑似《GTA 7》的线索](https://www.ithome.com/1/037/819.htm)
+7. [越南判处全球最大盗版影音网站 HiAnime 主犯 10 年有期徒刑，创该国数字盗版案件最高刑期纪录](https://www.ithome.com/1/037/818.htm)
+8. [奥斯卡最佳动画长片系列回归：《蜘蛛侠：超越宇宙》明年 6 月上映，号称影史首部 IMAX「特制」拍摄动画电影](https://www.ithome.com/1/037/816.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 32,056（今日 +499） · TypeScript
-   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-2. **[jundot/omlx](https://github.com/jundot/omlx)** — ⭐ 24,522（今日 +81） · Python
-   LLM inference server with continuous batching SSD caching for Apple Silicon — managed from the macOS menu bar
-3. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — ⭐ 81,288（今日 +181） · Python
-   Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX…
-4. **[mattpocock/skills](https://github.com/mattpocock/skills)** — ⭐ 340,608（今日 +1,125） · Shell
-   Skills for Real Engineers. Straight from my .agents directory.
-5. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 91,339（今日 +307） · C++
-   Bitcoin Core integration/staging tree
-6. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 52,155（今日 +804） · C++
+1. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 53,952（今日 +1,170） · C++
    Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports al…
-7. **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** — ⭐ 137,693（今日 +173） · C++
-   LLM inference in C/C++
-8. **[cursor/plugins](https://github.com/cursor/plugins)** — ⭐ 21,941（今日 +274） · TypeScript
-   Cursor plugin specification and official plugins
+2. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 91,709（今日 +276） · C++
+   Bitcoin Core integration/staging tree
+3. **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — ⭐ 21,388（今日 +427） · Python
+4. **[jundot/omlx](https://github.com/jundot/omlx)** — ⭐ 24,765（今日 +306） · Python
+   LLM inference server with continuous batching SSD caching for Apple Silicon — managed from the macOS menu bar
+5. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — ⭐ 3,436（今日 +304） · C++
+   Local inference engine optimized for NVIDIA Blackwell
+6. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 32,604（今日 +702） · TypeScript
+   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+7. **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — ⭐ 61,361（今日 +405） · TypeScript
+   Chrome DevTools for coding agents
+8. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 7,342（今日 +2,723） · Python
+   Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res…
 
 <sub>来源：GitHub Trending</sub>
 
 ---
 
-☀️ 别怕跨出舒适区的忐忑，敢于尝试新的可能，才会看见不一样的风景
+☀️ 大雪至，万物藏，积蓄力量静待春来，厚积沉淀，来日自有锋芒
 
 ---
 
 ## 📚 历史存档
 
+- [2026-12-07](editions/2026-12-07.md)
 - [2026-12-06](editions/2026-12-06.md)
 - [2026-12-05](editions/2026-12-05.md)
 - [2026-12-04](editions/2026-12-04.md)
