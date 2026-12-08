@@ -30,34 +30,34 @@
 
 ## 💻 科技动态
 
-1. [Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力](https://www.ithome.com/1/038/324.htm)
-2. [三星 Galaxy A58 手机渲染图曝光：弃用“按键岛”设计，9 核 Exynos 1680 芯片](https://www.ithome.com/1/038/323.htm)
-3. [英国法院驳回 Powermat 对苹果 7 亿美元无线充电专利预付款请求](https://www.ithome.com/1/038/322.htm)
-4. [微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之](https://www.ithome.com/1/038/321.htm)
-5. [ChatGPT、Claude 等 AI 应用即将登陆苹果 HomeView](https://www.ithome.com/1/038/320.htm)
-6. [IT早报 1208：特斯拉与 SpaceX 终止谈判；小米 18 定档 12 月 10 日；乘联会崔东树建议推出老头乐 C7 驾照；曝日系车在中国产量降至峰值 4 成...](https://www.ithome.com/1/038/319.htm)
-7. [开发者成功将 watchOS 移植至第七代 iPod nano，支持表盘、音乐等功能](https://www.ithome.com/1/038/318.htm)
-8. [斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花](https://www.ithome.com/1/038/313.htm)
+1. [Key 社核心创作者麻枝准逝世：享年 52 岁，此前罹患咽喉癌放弃积极治疗](https://www.ithome.com/1/038/705.htm)
+2. [腾讯《归环》「再日谈测试」开启招募，PC 推荐 i7-10700、16GB 内存及 RTX 3060 级配置](https://www.ithome.com/1/038/704.htm)
+3. [QQ 音乐简洁版登陆苹果 App Store：绿钻权益互通，主打极简操作等](https://www.ithome.com/1/038/703.htm)
+4. [雀巢调查潜在网络安全事件，消息称勒索软件组织对其勒索 8000 万美元](https://www.ithome.com/1/038/702.htm)
+5. [《雷曼：传奇再叙》藏彩蛋，暗讽某些游戏公司大量使用 AI](https://www.ithome.com/1/038/701.htm)
+6. [阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话](https://www.ithome.com/1/038/695.htm)
+7. [“首款第三方品牌星闪真无线耳机”漫步者 Lolli Spark 耳机上架：支持星闪 / 蓝牙双模连接，379 元](https://www.ithome.com/1/038/694.htm)
+8. [全球首艘风帆助力甲醇双燃料汽车滚装船“沪荣”轮在南通交付，首航将装载近 6000 辆车驶往巴西](https://www.ithome.com/1/038/687.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 8,751（今日 +1,293） · Python
+1. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 9,382（今日 +1,293） · Python
    Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res…
-2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 56,167（今日 +2,852） · C++
+2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 56,935（今日 +2,852） · C++
    Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports al…
-3. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 92,054（今日 +573） · C++
+3. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 92,154（今日 +573） · C++
    Bitcoin Core integration/staging tree
-4. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 20,556（今日 +1,306） · TypeScript
+4. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 21,023（今日 +1,306） · TypeScript
    The Open Standard for Generative UI
-5. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 33,064（今日 +582） · TypeScript
+5. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 33,230（今日 +582） · TypeScript
    Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-6. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — ⭐ 4,004（今日 +523） · C++
+6. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — ⭐ 4,269（今日 +523） · C++
    Local inference engine optimized for NVIDIA Blackwell
-7. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — ⭐ 11,718（今日 +1,026） · Rust
+7. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — ⭐ 12,226（今日 +1,026） · Rust
    Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor…
-8. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — ⭐ 82,111（今日 +483） · Python
+8. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — ⭐ 82,283（今日 +483） · Python
    Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX…
 
 <sub>来源：GitHub Trending</sub>
