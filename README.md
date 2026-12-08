@@ -6,69 +6,71 @@
 
 ---
 
-# 每日科技早报 · 2026-12-07 星期一
+# 每日科技早报 · 2026-12-08 星期二
 
 ## 📰 国内要闻
 
-1. 多个热门旅游城市酒店提前挂出 2027 年春节房价，有酒店标价从 459 元涨到 2589 元，涨幅达 5 倍
-2. 年末多家中小银行再掀存款降息潮，部分‌长期限利率‌与国有大行持平甚至‌倒挂‌
-3. 乘联分会崔东树：今年前 11 月新车共 144 款，自主品牌包揽 114 款
-4. 国际乒联混合团体世界杯：中国队 8 比 1 战胜日本，收获四连冠
-5. 多地整治婚介机构乱象：有红娘收 9999 元仅提供两个相亲对象微信号
-6. 微短剧专项治理举措落地，红果清理 “重生”“甜宠”“穿越” 等分类标签，大量同质化套路化劣质剧退场
-7. 湖南郴州 “永兴银楼” 再次流拍，据称由 5 万两白银打造，含纯银 1.75 吨，评估价 1204.7 万元
-8. 我国科研人员发布目前精度最高的 “地球重力图”，局部精度较此前国际最高水平最多提升约 37%
-9. 珠海航展 7 日开幕：近 50 个国家和地区的超 1100 家企业参展，参展装备超过 3000 件
-10. 美股步入 “不眠时代”：7 日上午 10 点起正式进入 “23 小时交易”‌，每日仅休市 1 小时
-11. 研究显示：今夏极端天气致欧洲经济活动损失 1120 亿欧元，系去年的约 2.6 倍
-12. 梅赛德斯 - 奔驰与工会达成初步协议：将保留德国全部工厂，员工同意延长工时
-13. 李在明夫妇正式入住青瓦台官邸，结束 1672 天 “龙山洞时代”
-14. 马航 MH370 航班失踪 12 年后重启搜寻，并与搜寻公司签 7000 万美元对赌协议，只有找到客机残片，才能获得报酬
-15. 美国一架 F-16 战机 4 日在霍尔木兹海峡附近坠毁，美媒称初步迹象显示系被己方误击
+1. 暴雪、寒潮等 4 预警齐发：江西、湖南、广西等局地降温可达 14 至 16℃；湖北、陕西、河南等地有暴雪
+2. 医保个人账户跨省共济全面支持跨省就医购药使用，覆盖所有省份、所有统筹地区
+3. 2026 年访澳旅客累计已突破 4000 万人次，较 2025 年提前 26 天
+4. 中国商飞在航展首日获 C919 超 200 架订单，其实际执行航班量超 7.1 万班次
+5. 官方通报 “付费参观中国天眼”：全面停止有偿进入基地参观，涉事酒店停业，多人被处理
+6. 两部门：社保基金境内投资股票等权益类资产比例合计不得超过 40%
+7. 11 月末我国外汇储备规模为 33841 亿美元，降幅为 0.62%；央行连续 25 个月增持黄金，11 月末黄金储备约 2455 吨
+8. 全球首例商业化脑机接口植入者：总费用近 50 万元，手部功能有提升但尚难应付正常生活
+9. 中国物理学家黄燕萍入选《自然》年度十大科学人物，其在寻找 “胶球” 方面取得突破
+10. 特斯拉与 SpaceX 正式终止合并谈判，双方未能就估值等条款达成一致，特斯拉盘前跌超 10%
+11. 美国拟放宽商业火箭发射规定，目标到 2035 年实现每年 10000 次火箭发射
+12. YouTube 拟将全 AI 生成音乐排除出订阅收入分成计划，以保人类创作者权益
+13. 韩国选出最能代表 2026 年的成语 “无耻之耻”，意为应当以不知羞耻为耻，出自中国古籍《孟子》
+14. 越南拟在河内建设耗资 9.19 亿美元的特朗普大厦，楼高 360 米为全越南最高
+15. 英国计划 2027 年底废除纸质股票，推动证券市场全面数字化
 
 <sub>来源：60 秒读懂世界</sub>
 
 ## 💻 科技动态
 
-1. [OpenAI 下周在韩国开设其首家快闪店，推广 AI 智能体 Dots](https://www.ithome.com/1/037/929.htm)
-2. [消息称某厂阔直板工程机搭载 2nm 骁龙 8E6 系列旗舰芯，预计归属荣耀旗下](https://www.ithome.com/1/037/928.htm)
-3. [蓝戟发布 Arc Pro B65 Super TF-S 32G 显卡，涡轮风扇散热](https://www.ithome.com/1/037/927.htm)
-4. [特斯拉上海超级工厂第 500 万辆整车下线，撑起全球近半交付](https://www.ithome.com/1/037/926.htm)
-5. [vivo S70 真机 + 闪光人像专业套装外观曝光，12 月 14 日发布](https://www.ithome.com/1/037/924.htm)
-6. [马斯克：特斯拉将让优步司机转变为自动驾驶车队所有者](https://www.ithome.com/1/037/923.htm)
-7. [海盗船承认部分 NAUTILUS II 液冷出现漏液：支架压力过大致泵壳开裂，已暂停发货](https://www.ithome.com/1/037/921.htm)
-8. [高德地图：全球首个针对可折叠设计 iPhone 的分屏导航上线，鸿蒙和安卓后续就来](https://www.ithome.com/1/037/920.htm)
+1. [Anthropic 报告：智能体可推动更多新研究出现，但未必能提升生产力](https://www.ithome.com/1/038/324.htm)
+2. [三星 Galaxy A58 手机渲染图曝光：弃用“按键岛”设计，9 核 Exynos 1680 芯片](https://www.ithome.com/1/038/323.htm)
+3. [英国法院驳回 Powermat 对苹果 7 亿美元无线充电专利预付款请求](https://www.ithome.com/1/038/322.htm)
+4. [微软承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之](https://www.ithome.com/1/038/321.htm)
+5. [ChatGPT、Claude 等 AI 应用即将登陆苹果 HomeView](https://www.ithome.com/1/038/320.htm)
+6. [IT早报 1208：特斯拉与 SpaceX 终止谈判；小米 18 定档 12 月 10 日；乘联会崔东树建议推出老头乐 C7 驾照；曝日系车在中国产量降至峰值 4 成...](https://www.ithome.com/1/038/319.htm)
+7. [开发者成功将 watchOS 移植至第七代 iPod nano，支持表盘、音乐等功能](https://www.ithome.com/1/038/318.htm)
+8. [斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花](https://www.ithome.com/1/038/313.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 54,452（今日 +1,170） · C++
-   Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports al…
-2. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 91,791（今日 +276） · C++
-   Bitcoin Core integration/staging tree
-3. **[andrewyng/openworker](https://github.com/andrewyng/openworker)** — ⭐ 21,523（今日 +427） · Python
-4. **[jundot/omlx](https://github.com/jundot/omlx)** — ⭐ 24,814（今日 +306） · Python
-   LLM inference server with continuous batching SSD caching for Apple Silicon — managed from the macOS menu bar
-5. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — ⭐ 3,537（今日 +304） · C++
-   Local inference engine optimized for NVIDIA Blackwell
-6. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 32,679（今日 +702） · TypeScript
-   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-7. **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — ⭐ 61,429（今日 +405） · TypeScript
-   Chrome DevTools for coding agents
-8. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 7,524（今日 +2,723） · Python
+1. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 8,751（今日 +1,293） · Python
    Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res…
+2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 56,167（今日 +2,852） · C++
+   Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports al…
+3. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 92,054（今日 +573） · C++
+   Bitcoin Core integration/staging tree
+4. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 20,556（今日 +1,306） · TypeScript
+   The Open Standard for Generative UI
+5. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 33,064（今日 +582） · TypeScript
+   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+6. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — ⭐ 4,004（今日 +523） · C++
+   Local inference engine optimized for NVIDIA Blackwell
+7. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — ⭐ 11,718（今日 +1,026） · Rust
+   Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor…
+8. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — ⭐ 82,111（今日 +483） · Python
+   Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX…
 
 <sub>来源：GitHub Trending</sub>
 
 ---
 
-☀️ 大雪至，万物藏，积蓄力量静待春来，厚积沉淀，来日自有锋芒
+☀️ 只有回不去的过往，没有到不了的明天，坚持住，熬过黑暗，黎明就在不远的前方
 
 ---
 
 ## 📚 历史存档
 
+- [2026-12-08](editions/2026-12-08.md)
 - [2026-12-07](editions/2026-12-07.md)
 - [2026-12-06](editions/2026-12-06.md)
 - [2026-12-05](editions/2026-12-05.md)
