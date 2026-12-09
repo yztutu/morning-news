@@ -6,70 +6,71 @@
 
 ---
 
-# 每日科技早报 · 2026-12-08 星期二
+# 每日科技早报 · 2026-12-09 星期三
 
 ## 📰 国内要闻
 
-1. 暴雪、寒潮等 4 预警齐发：江西、湖南、广西等局地降温可达 14 至 16℃；湖北、陕西、河南等地有暴雪
-2. 医保个人账户跨省共济全面支持跨省就医购药使用，覆盖所有省份、所有统筹地区
-3. 2026 年访澳旅客累计已突破 4000 万人次，较 2025 年提前 26 天
-4. 中国商飞在航展首日获 C919 超 200 架订单，其实际执行航班量超 7.1 万班次
-5. 官方通报 “付费参观中国天眼”：全面停止有偿进入基地参观，涉事酒店停业，多人被处理
-6. 两部门：社保基金境内投资股票等权益类资产比例合计不得超过 40%
-7. 11 月末我国外汇储备规模为 33841 亿美元，降幅为 0.62%；央行连续 25 个月增持黄金，11 月末黄金储备约 2455 吨
-8. 全球首例商业化脑机接口植入者：总费用近 50 万元，手部功能有提升但尚难应付正常生活
-9. 中国物理学家黄燕萍入选《自然》年度十大科学人物，其在寻找 “胶球” 方面取得突破
-10. 特斯拉与 SpaceX 正式终止合并谈判，双方未能就估值等条款达成一致，特斯拉盘前跌超 10%
-11. 美国拟放宽商业火箭发射规定，目标到 2035 年实现每年 10000 次火箭发射
-12. YouTube 拟将全 AI 生成音乐排除出订阅收入分成计划，以保人类创作者权益
-13. 韩国选出最能代表 2026 年的成语 “无耻之耻”，意为应当以不知羞耻为耻，出自中国古籍《孟子》
-14. 越南拟在河内建设耗资 9.19 亿美元的特朗普大厦，楼高 360 米为全越南最高
-15. 英国计划 2027 年底废除纸质股票，推动证券市场全面数字化
+1. 12 月出游淡季机票迎 “地板价”，多航线加上机建燃油都比高铁便宜
+2. 今年前 11 个月我国货物贸易进出口同比增长 20.8%，延续良好增长态势；其中出口增长 18.1%，进口增长 24.6%
+3. 11 月我国新能源乘用车零售渗透率首破 70%，崔东树：明年车市会比今年好
+4. 工信部拟修订电动汽车碰撞后安全要求：明确碰撞后电池需 60 分钟内不起火不爆炸
+5. 广州租房代收水电新规明年 1 月 1 日起实施：房东加收水电费面临最高 5 倍罚款
+6. 官方定调 2027 年楼市：现房销售、主办银行等全面进入落地年
+7. 医保局：2026 年度全国基本医保参保人数 13.31 亿，连续两年实现增长，参保率稳定在 95%
+8. 中国手术机器人在意大利 “上岗”，首进公立医院主刀手术，医生：精度更高、结果更好
+9. 2026 全球 20 个最佳购物城市榜单发布：上海登顶榜首，超伦敦、东京、纽约，购物体验被评为处于巅峰状态
+10. 2027 年 U20 亚洲杯抽签：东道主中国队落位 A 组，07、08 年龄段球员迎来大赛首秀
+11. 韩国拟将刑责年龄由 “不满 14 周岁” 下调为 “不满 13 周岁”，将是韩国 70 多年来首次修改刑责年龄
+12. 英国明年 5 月起正式实施社交媒体禁令，禁止 16 岁以下人群使用一系列社交媒体应用程序
+13. 国际航协：2027 年航空业燃油支出预计将创纪录，较 2026 年增长 18%
+14. 英伟达、微软、OpenAI 宣布结盟：推动 AI 数据互通，打破 AI 智能体数据壁垒
+15. 2026 年德国企业破产数量或创 14 年新高：预计 2026 年将达到 2.62 万家，较 2025 年增加 9%
 
 <sub>来源：60 秒读懂世界</sub>
 
 ## 💻 科技动态
 
-1. [Key 社核心创作者麻枝准逝世：享年 52 岁，此前罹患咽喉癌放弃积极治疗](https://www.ithome.com/1/038/705.htm)
-2. [腾讯《归环》「再日谈测试」开启招募，PC 推荐 i7-10700、16GB 内存及 RTX 3060 级配置](https://www.ithome.com/1/038/704.htm)
-3. [QQ 音乐简洁版登陆苹果 App Store：绿钻权益互通，主打极简操作等](https://www.ithome.com/1/038/703.htm)
-4. [雀巢调查潜在网络安全事件，消息称勒索软件组织对其勒索 8000 万美元](https://www.ithome.com/1/038/702.htm)
-5. [《雷曼：传奇再叙》藏彩蛋，暗讽某些游戏公司大量使用 AI](https://www.ithome.com/1/038/701.htm)
-6. [阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话](https://www.ithome.com/1/038/695.htm)
-7. [“首款第三方品牌星闪真无线耳机”漫步者 Lolli Spark 耳机上架：支持星闪 / 蓝牙双模连接，379 元](https://www.ithome.com/1/038/694.htm)
-8. [全球首艘风帆助力甲醇双燃料汽车滚装船“沪荣”轮在南通交付，首航将装载近 6000 辆车驶往巴西](https://www.ithome.com/1/038/687.htm)
+1. [消息称亚马逊有望获得英国最大数据中心建设权，总设计容量可达 3.2GW](https://www.ithome.com/1/039/156.htm)
+2. [vivo S70 系列手机人像套装官宣上线，支持「4K 闪光原相机」创作拍摄](https://www.ithome.com/1/039/155.htm)
+3. [未来 10 年全部花光：乔布斯遗孀豪掷 34 亿美元，只为给地球“降温”](https://www.ithome.com/1/039/154.htm)
+4. [《巫师 4》上架微软商店，有望于 TGA 2026 公布最新进展](https://www.ithome.com/1/039/152.htm)
+5. [担忧偷拍风险，澳大利亚人口第一大州禁止在公立学校使用智能眼镜](https://www.ithome.com/1/039/151.htm)
+6. [IDC：今年前三季度全球家用清洁机器人出货 3034.2 万台，同比增长 18.6%](https://www.ithome.com/1/039/146.htm)
+7. [世嘉新作《异于天堂》开发完成，进入压盘阶段](https://www.ithome.com/1/039/149.htm)
+8. [韩国现代信用卡公司遭黑客攻击，约 80 万条加盟商信息外泄](https://www.ithome.com/1/039/148.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 9,382（今日 +1,293） · Python
+1. **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — ⭐ 62,424（今日 +398） · TypeScript
+   Chrome DevTools for coding agents
+2. **[helm/helm](https://github.com/helm/helm)** — ⭐ 30,782（今日 +23） · Go
+   The Kubernetes Package Manager
+3. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 10,230（今日 +1,709） · Python
    Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res…
-2. **[Niko1221/Strata](https://github.com/Niko1221/Strata)** — ⭐ 56,935（今日 +2,852） · C++
-   Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports al…
-3. **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** — ⭐ 92,154（今日 +573） · C++
-   Bitcoin Core integration/staging tree
-4. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 21,023（今日 +1,306） · TypeScript
+4. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** — ⭐ 83,532（今日 +129） · TypeScript
+   🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build convers…
+5. **[prettier/prettier](https://github.com/prettier/prettier)** — ⭐ 52,762（今日 +19） · JavaScript
+   Prettier is an opinionated code formatter.
+6. **[fluxcd/flux2](https://github.com/fluxcd/flux2)** — ⭐ 8,759（今日 +13） · Go
+   Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
+7. **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — ⭐ 82,591（今日 +219） · Python
+   Learn AI Engineering! Learn it. Build it. Ship it for others.
+8. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 21,770（今日 +1,187） · TypeScript
    The Open Standard for Generative UI
-5. **[Infisical/infisical](https://github.com/Infisical/infisical)** — ⭐ 33,230（今日 +582） · TypeScript
-   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
-6. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — ⭐ 4,269（今日 +523） · C++
-   Local inference engine optimized for NVIDIA Blackwell
-7. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — ⭐ 12,226（今日 +1,026） · Rust
-   Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor…
-8. **[unslothai/unsloth](https://github.com/unslothai/unsloth)** — ⭐ 82,283（今日 +483） · Python
-   Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX…
 
 <sub>来源：GitHub Trending</sub>
 
 ---
 
-☀️ 只有回不去的过往，没有到不了的明天，坚持住，熬过黑暗，黎明就在不远的前方
+☀️ 不要假装很努力，因为结果不会陪你演戏，生活是公平的竞技场，付出才会有回报
 
 ---
 
 ## 📚 历史存档
 
+- [2026-12-09](editions/2026-12-09.md)
 - [2026-12-08](editions/2026-12-08.md)
 - [2026-12-07](editions/2026-12-07.md)
 - [2026-12-06](editions/2026-12-06.md)
