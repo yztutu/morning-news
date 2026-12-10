@@ -6,70 +6,71 @@
 
 ---
 
-# 每日科技早报 · 2026-12-09 星期三
+# 每日科技早报 · 2026-12-10 星期四
 
 ## 📰 国内要闻
 
-1. 12 月出游淡季机票迎 “地板价”，多航线加上机建燃油都比高铁便宜
-2. 今年前 11 个月我国货物贸易进出口同比增长 20.8%，延续良好增长态势；其中出口增长 18.1%，进口增长 24.6%
-3. 11 月我国新能源乘用车零售渗透率首破 70%，崔东树：明年车市会比今年好
-4. 工信部拟修订电动汽车碰撞后安全要求：明确碰撞后电池需 60 分钟内不起火不爆炸
-5. 广州租房代收水电新规明年 1 月 1 日起实施：房东加收水电费面临最高 5 倍罚款
-6. 官方定调 2027 年楼市：现房销售、主办银行等全面进入落地年
-7. 医保局：2026 年度全国基本医保参保人数 13.31 亿，连续两年实现增长，参保率稳定在 95%
-8. 中国手术机器人在意大利 “上岗”，首进公立医院主刀手术，医生：精度更高、结果更好
-9. 2026 全球 20 个最佳购物城市榜单发布：上海登顶榜首，超伦敦、东京、纽约，购物体验被评为处于巅峰状态
-10. 2027 年 U20 亚洲杯抽签：东道主中国队落位 A 组，07、08 年龄段球员迎来大赛首秀
-11. 韩国拟将刑责年龄由 “不满 14 周岁” 下调为 “不满 13 周岁”，将是韩国 70 多年来首次修改刑责年龄
-12. 英国明年 5 月起正式实施社交媒体禁令，禁止 16 岁以下人群使用一系列社交媒体应用程序
-13. 国际航协：2027 年航空业燃油支出预计将创纪录，较 2026 年增长 18%
-14. 英伟达、微软、OpenAI 宣布结盟：推动 AI 数据互通，打破 AI 智能体数据壁垒
-15. 2026 年德国企业破产数量或创 14 年新高：预计 2026 年将达到 2.62 万家，较 2025 年增加 9%
+1. 全国铁路 12 月 28 日起实行新的列车运行图；京沪高铁再提速，列车将全部按时速 350 公里高标运行
+2. 统计局：11 月份居民消费价格同比上涨 0.6%；工业生产者出厂价格同比上涨 5.3%
+3. 黄金饰品价格由上月上涨 4.5% 转为下降 8.5%，为 2022 年 3 月以来首次转降
+4. 多地推进闲置公物再利用：从千吨级科考船到铝合金窗框，材尽其用
+5. 余额宝 7 日年化收益率跌破 0.8%：1 万元日收益仅 0.22 元左右，12 年前万元日收益一度接近 1.8 元
+6. 我国商业核聚变再迎突破：实现 11339 秒稳态运行，运行时长较年初提升 7.5 倍
+7. 元宇宙领域首个国标立项，我国将建立全国统一的数字人身份标识体系
+8. 月球上有液态水活动记录，南大科研团队从一粒微米级月壤中找到关键线索
+9. 香港联交所宣布 12 月 14 日上午 9 时起取消恒大汽车上市地位
+10. 瑞银亿万富豪报告：中国内地亿万富豪增至 562 位，比 2025 年增加 92 人，总财富增长 29.3%
+11. 韩国宇宙航空厅宣布，韩国将建造第二座航天中心，发展可重复使用火箭
+12. 研究显示：全球约有 6.35 亿人受到腰痛困扰，占全球人口近 8%，女性患病率比男性高约 63%
+13. 马来西亚拟建两套 AI 系统，一套用中国技术，另一套用美国技术
+14. 美国纽约加强地铁安全：每日增派 100 名警员，国民警卫队覆盖超 200 座车站
+15. 特朗普 “战争部” 改名计划告吹：美国 “战争部” 更名条款被删除，改名耗资可能高达 1.25 亿美元
 
 <sub>来源：60 秒读懂世界</sub>
 
 ## 💻 科技动态
 
-1. [中国 AI 模型加速抢占编程市场：OpenRouter 开源模型份额反超闭源模型，OpenAI、Anthropic 降价应对竞争](https://www.ithome.com/1/039/226.htm)
-2. [全国铁路 12 月 28 日调图：同步变更动车组列车车次，京沪高铁全部按时速 350 公里运行、北京南至上海虹桥首次一站直达](https://www.ithome.com/1/039/215.htm)
-3. [马斯克称中国太阳能发展令人惊叹、喊话美国加把劲：特斯拉、SpaceX 各自瞄准年产能 100GW](https://www.ithome.com/1/039/204.htm)
-4. [火狐 Firefox 浏览器 162 发布：兑现 13 年前承诺，启动参数支持最大化窗口](https://www.ithome.com/1/039/197.htm)
-5. [Mophie 推出 iPhone 18 Pro 系列手机壳 Juice Pack Extreme，自带 3,800 mAh 电池](https://www.ithome.com/1/039/189.htm)
-6. [Raspberry Pi 5 系列即将支持“挂起到 RAM”：介于开机和待机之间，可快速恢复](https://www.ithome.com/1/039/182.htm)
-7. [雷军晒小米 18 标准版徕卡 2 亿大底潜望长焦镜头模组，称长焦影像迎来史诗级加强](https://www.ithome.com/1/039/174.htm)
-8. [小米 REDMI 电视 A Pro 43 2027 预售：43 英寸 4K 165Hz，1499 元](https://www.ithome.com/1/039/173.htm)
+1. [雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务](https://www.ithome.com/1/040/093.htm)
+2. [联发科 11 月销售额 715 亿元新台币，同比增长 52.5%](https://www.ithome.com/1/040/079.htm)
+3. [玛莎拉蒂品牌日今晚举行，或带来与尊界合作最新消息](https://www.ithome.com/1/040/078.htm)
+4. [vivo、iQOO 手机终于支持第三方图标包，OriginOS 7 系统 12 月版本开推](https://www.ithome.com/1/040/063.htm)
+5. [CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC](https://www.ithome.com/1/040/057.htm)
+6. [DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板](https://www.ithome.com/1/040/041.htm)
+7. [八位堂猎户座 3 代青春炫彩 NS 版手柄发售，179 元](https://www.ithome.com/1/040/040.htm)
+8. [广汽传祺向往 S7 PHEV 获推 OTA 7.0 更新：同级首搭 Momenta R7 世界模型](https://www.ithome.com/1/040/039.htm)
 
 <sub>来源：IT之家</sub>
 
 ## 🔥 GitHub 今日热门
 
-1. **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** — ⭐ 62,444（今日 +398） · TypeScript
-   Chrome DevTools for coding agents
-2. **[helm/helm](https://github.com/helm/helm)** — ⭐ 30,794（今日 +23） · Go
-   The Kubernetes Package Manager
-3. **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** — ⭐ 10,264（今日 +1,709） · Python
-   Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or res…
-4. **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** — ⭐ 83,548（今日 +129） · TypeScript
-   🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build convers…
-5. **[prettier/prettier](https://github.com/prettier/prettier)** — ⭐ 52,774（今日 +19） · JavaScript
-   Prettier is an opinionated code formatter.
-6. **[fluxcd/flux2](https://github.com/fluxcd/flux2)** — ⭐ 8,766（今日 +13） · Go
-   Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.
-7. **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** — ⭐ 82,620（今日 +219） · Python
-   Learn AI Engineering! Learn it. Build it. Ship it for others.
-8. **[thesysdev/openui](https://github.com/thesysdev/openui)** — ⭐ 21,801（今日 +1,187） · TypeScript
-   The Open Standard for Generative UI
+1. **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** — ⭐ 21,054（今日 +265） · Python
+   Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord /…
+2. **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** — ⭐ 15,631（今日 +1,598） · Rust
+   Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Wor…
+3. **[mksglu/context-mode](https://github.com/mksglu/context-mode)** — ⭐ 35,625（今日 +114） · JavaScript
+   Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99%…
+4. **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** — ⭐ 1,226（今日 +4） · Python
+   Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible wi…
+5. **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — ⭐ 269,834（今日 +376） · Python
+   The agent that grows with you
+6. **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** — ⭐ 68,986（今日 +1,573） · Python
+   Hindsight: Agent Memory That Learns
+7. **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** — ⭐ 10,447（今日 +232） · CSS
+   ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for…
+8. **[zed-industries/gpui](https://github.com/zed-industries/gpui)** — ⭐ 3,944（今日 +918） · Rust
+   A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 <sub>来源：GitHub Trending</sub>
 
 ---
 
-☀️ 不要假装很努力，因为结果不会陪你演戏，生活是公平的竞技场，付出才会有回报
+☀️ 与其追马不如种草，让自己变得更优秀，当你盛开时蝴蝶自来，美好也会不期而遇
 
 ---
 
 ## 📚 历史存档
 
+- [2026-12-10](editions/2026-12-10.md)
 - [2026-12-09](editions/2026-12-09.md)
 - [2026-12-08](editions/2026-12-08.md)
 - [2026-12-07](editions/2026-12-07.md)
